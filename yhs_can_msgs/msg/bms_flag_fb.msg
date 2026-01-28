@@ -1,4 +1,3 @@
-
 uint8 bms_flag_fb_soc
 bool bms_flag_fb_single_ov
 bool bms_flag_fb_single_uv
